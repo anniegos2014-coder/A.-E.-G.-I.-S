@@ -1,0 +1,3 @@
+# AEGIS Android prototype
+Open-source Android WebView application. Build with Android Studio (SDK 35, JDK 17, Gradle 8.9) or run the Build Android APK workflow. Download the AEGIS-APK artifact, unzip and install app-debug.apk. Android may require permission to install unknown apps. GitHub Actions free quotas apply.
+Camera and microphone access is requested only for the local app origin and only for requested supported resources. Sensors are stopped on pause. Hand tracking depends on external MediaPipe CDN code. Browser speech recognition may not work in Android WebView. No general AI model, Python runtime, or full cybersecurity monitoring is included. The Guardian feature is a basic status display. This project has not been compiled or device tested.
